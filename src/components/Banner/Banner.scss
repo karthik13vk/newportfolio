@@ -78,7 +78,7 @@
         @include mobile {
           font-size: 42px;
         }
-         @include table {
+        @include table {
           font-size: 64px;
         }
         span {
@@ -136,7 +136,7 @@
     font-weight: bold;
     z-index: 0;
   }
-   .banner-icon {
+  .banner-icon {
     position: absolute;
     top: 18%;
     right: 12%;
@@ -166,101 +166,99 @@
     svg {
       filter: drop-shadow(0 0 8px rgba(30, 213, 231, 0.7));
     }
-      animation: iconGlow 3s ease-in-out infinite;
-
+    animation: iconGlow 3s ease-in-out infinite;
   }
   .banner-icon {
-  position: absolute;
-  top: 18%;
-  right: 12%;
+    position: absolute;
+    top: 18%;
+    right: 12%;
 
-  width: 85px;
-  height: 85px;
+    width: 85px;
+    height: 85px;
 
-  display: flex;
-  align-items: center;
-  justify-content: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-  font-size: 48px;
-  color: #1ed5e7;
+    font-size: 48px;
+    color: #1ed5e7;
 
-  background: rgba(30, 213, 231, 0.08);
-  border: 1px solid rgba(30, 213, 231, 0.3);
-  border-radius: 22px;
+    background: rgba(30, 213, 231, 0.08);
+    border: 1px solid rgba(30, 213, 231, 0.3);
+    border-radius: 22px;
 
-  backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
 
-  box-shadow:
-    0 0 20px rgba(30, 213, 231, 0.15),
-    inset 0 0 15px rgba(30, 213, 231, 0.08);
+    box-shadow:
+      0 0 20px rgba(30, 213, 231, 0.15),
+      inset 0 0 15px rgba(30, 213, 231, 0.08);
 
-  z-index: 5;
+    z-index: 5;
 
-  animation: iconGlow 3s ease-in-out infinite;
+    animation: iconGlow 3s ease-in-out infinite;
 
-  svg {
-    filter: drop-shadow(0 0 8px rgba(30, 213, 231, 0.7));
+    svg {
+      filter: drop-shadow(0 0 8px rgba(30, 213, 231, 0.7));
+    }
   }
-}
 
-.floating-icon {
-  position: absolute;
+  .floating-icon {
+    position: absolute;
 
-  width: 58px;
-  height: 58px;
+    width: 58px;
+    height: 58px;
 
-  display: flex;
-  align-items: center;
-  justify-content: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-  font-size: 30px;
+    font-size: 30px;
 
-  background: rgba(30, 213, 231, 0.08);
-  border: 1px solid rgba(30, 213, 231, 0.3);
-  border-radius: 16px;
+    background: rgba(30, 213, 231, 0.08);
+    border: 1px solid rgba(30, 213, 231, 0.3);
+    border-radius: 16px;
 
-  backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
 
-  box-shadow:
-    0 0 20px rgba(30, 213, 231, 0.15),
-    inset 0 0 12px rgba(30, 213, 231, 0.08);
+    box-shadow:
+      0 0 20px rgba(30, 213, 231, 0.15),
+      inset 0 0 12px rgba(30, 213, 231, 0.08);
 
-  z-index: 5;
+    z-index: 5;
 
-  svg {
-    filter: drop-shadow(0 0 7px currentColor);
+    svg {
+      filter: drop-shadow(0 0 7px currentColor);
+    }
+    animation: iconGlow 3s ease-in-out infinite;
   }
-   animation: iconGlow 3s ease-in-out infinite;
-}
 
-.react-icon {
-  top: 12%;
-  right: 41%;
-  color: #61dafb;
-}
+  .react-icon {
+    top: 12%;
+    right: 41%;
+    color: #61dafb;
+  }
 
-.database-icon {
-  top: 68%;
-  right: 13%;
-  color: #1ed5e7;
-}
+  .database-icon {
+    top: 68%;
+    right: 13%;
+    color: #1ed5e7;
+  }
 
-.server-icon {
-  top: 22%;
-  right: 5%;
-  color: #68d391;
-}
+  .server-icon {
+    top: 22%;
+    right: 5%;
+    color: #68d391;
+  }
 
-.laptop-icon {
-  top: 75%;
-  right: 42%;
-  color: #a78bfa;
-}
-
-
+  .laptop-icon {
+    top: 75%;
+    right: 42%;
+    color: #a78bfa;
+  }
 }
 @keyframes iconGlow {
-  0%, 100% {
+  0%,
+  100% {
     box-shadow: 0 0 15px rgba(30, 213, 231, 0.15);
   }
 
@@ -276,38 +274,39 @@
 
 @media (max-width: 768px) {
   .banner {
-  .floating-icon {
-    width: 42px;
-    height: 42px;
-    font-size: 22px;
-    border-radius: 12px;
-  }
+    .floating-icon {
+      width: 42px;
+      height: 42px;
+      font-size: 22px;
+      border-radius: 12px;
+    }
 
-  .react-icon {
-    top: 12%;
-    right: 0%;
-    left: 8%;
-  }
+    .react-icon {
+      top: 12%;
+      right: 0%;
+      left: 8%;
+    }
 
-  .database-icon {
-    top: 65%;
-    right: 5%;
-  }
+    .database-icon {
+      top: 65%;
+      right: 5%;
+    }
 
-  .server-icon {
-    top: 15%;
-    right: 5%;
-  }
+    .server-icon {
+      top: 15%;
+      right: 5%;
+    }
 
-  .laptop-icon {
-    display: none;
-  }
+    .laptop-icon {
+      // display: none;
+      left: 8%;
+    }
 
-  .banner-icon {
-    width: 60px;
-    height: 60px;
-    font-size: 34px;
-    right: 5%;
-  }
+    .banner-icon {
+      width: 60px;
+      height: 60px;
+      font-size: 34px;
+      right: 5%;
+    }
   }
 }
