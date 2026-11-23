@@ -40,6 +40,9 @@
       -webkit-text-stroke-width: 1px;
       -webkit-text-stroke-color: #efe9e9;
       color: transparent;
+      @include table {
+        font-size: 68px;
+      }
     }
 
     h3 {
@@ -64,9 +67,11 @@
       margin-top: 20px;
       @include mobile {
         padding-left: 0;
+        flex-wrap: wrap;
       }
       @include table {
         padding-left: 0;
+        flex-wrap: wrap;
       }
 
       li {
@@ -143,7 +148,10 @@
       height: 520px;
       margin-bottom: 12px;
       @include mobile {
-        height: 350px;
+        height: auto;
+      }
+      @include table {
+        height: auto;
       }
     }
     .sliderimg {

@@ -134,7 +134,7 @@ export default function AboutSkills({
           </h2>
 
           <p className="about-description">
-            I m a passionate Front-End Developer with 5+ years of
+            I m a passionate Front-End Developer with 5aa+ years of
             experience building web applications and digital products.
             I love turning ideas into reality through clean code and
             user-centered design.

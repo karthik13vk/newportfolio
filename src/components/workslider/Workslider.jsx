@@ -11,8 +11,10 @@ import {
   TooltipProvider,
 } from "@radix-ui/react-tooltip";
 // import alumina from "./project/alumina.png";
-import raretex from "./project/raretex.png";
+// import raretex from "./project/raretex.png";
 import sigmaprint from "./project/sigmaprint.png";
+import blazon from "./project/blazon.png";
+import homeloanscanada from "./project/homeloanscanada.png";
 import signatureinteriors from "./project/signatureinteriors.png";
 import smile3denterprises from "./project/smile3denterprises.png";
 import starnine from "./project/starnine-screen.png";
@@ -22,7 +24,7 @@ import nanoex from "./project/nanoex-screen.png";
 // import bharathchemicals from "./project/bharathchemicals.png";
 // import blazon from "./project/blazon.png";
 import drmmyusuf from "./project/drmmyusuf.png";
-import grpromoters from "./project/grpromoters.png";
+// import grpromoters from "./project/grpromoters.png";
 import gowriplates from "./project/gowriplates.png";
 // import kintechind from "./project/kintechind.png";
 import pmgschool from "./project/pmgschool.png";
@@ -38,29 +40,6 @@ import { useEffect } from "react";
 const projects = [
   {
     num: "01",
-    category: "Nanoex ",
-    title: "projects 30",
-    desc: "Developed the Nanoex website from scratch using React.js for the front-end architecture, SCSS for modular and maintainable styling, and Material UI for consistent, modern components. The site incorporates smooth scroll animations powered by GSAP and is fully optimized for responsiveness, delivering a seamless and visually appealing user experience across desktops, tablets, and mobile devices.",
-    stack: [{ name: "React Js" }, { name: "SCSS" }, { name: "Material UI" }],
-    projimg: nanoex,
-    projectlink: "https://karthik13vk.github.io/Nanoex_MUI/",
-  },
-  {
-    num: "02",
-    category: "Smile3denterprises",
-    title: "projects 1",
-    desc: "Developed a custom website for Smile3denterprises using HTML, CSS, Bootstrap, and JavaScript for their gift product business. Integrated jQuery FancyBox for interactive image galleries and AOS animations for dynamic scrolling effects. The site features a responsive, user-friendly design with high-quality product images to create an engaging online shopping experience across all devices.",
-    stack: [
-      { name: "Html" },
-      { name: "CSS" },
-      { name: "JavaScript" },
-      { name: "jQuery" },
-    ],
-    projimg: smile3denterprises,
-    projectlink: " http://smile3denterprises.com/",
-  },
-  {
-    num: "03",
     category: "Starnine Solutions ",
     title: "projects 21",
     desc: "Developed a custom website for Starnine Solutions, an IT company, using HTML, CSS, Bootstrap, and JavaScript to support their mobile app, web app, and website services. Integrated smooth scroll animations with GSAP and built a dynamic, responsive, and user-friendly design featuring high-quality images for a seamless experience across all devices.",
@@ -75,28 +54,56 @@ const projects = [
     projectlink: "https://starninesolutions.com/",
   },
   {
-    num: "04",
+    num: "02",
     category: "Agasthiya Maha Siva Nadi Jothidam ",
     title: "projects 30",
     desc: "Designed and developed a dynamic website for Agasthiya Maha Siva Nadi Jothidam, an astrology service specializing in thumb impression-based readings, with image galleries and detailed content. Built using HTML, CSS, Bootstrap, Jquery, PHP the site includes GSAP-powered scroll animations and a fully responsive, visually engaging design optimized for all devices.",
-    stack: [{ name: "Html" }, { name: "CSS" }, { name: "PHP (CodeIgniter)" }],
+    stack: [
+      { name: "Html" },
+      { name: "CSS" },
+      { name: "PHP (CodeIgniter)" },
+      { name: "Mysql" },
+    ],
     projimg: astrology,
     projectlink: "https://agasthiyamahasivanadijothidam.com/",
+  },
+  {
+    num: "03",
+    category: "Nanoex ",
+    title: "projects 30",
+    desc: "Developed the Nanoex website from scratch using React.js for the front-end architecture, SCSS for modular and maintainable styling, and Material UI for consistent, modern components. The site incorporates smooth scroll animations powered by GSAP and is fully optimized for responsiveness, delivering a seamless and visually appealing user experience across desktops, tablets, and mobile devices.",
+    stack: [{ name: "React Js" }, { name: "SCSS" }, { name: "Material UI" }],
+    projimg: nanoex,
+    projectlink: "https://karthik13vk.github.io/Nanoex_MUI/",
+  },
+  {
+    num: "04",
+    category: "Smile3denterprises",
+    title: "projects 1",
+    desc: "Developed a custom website for Smile3denterprises using HTML, CSS, Bootstrap, and JavaScript for their gift product business. Integrated jQuery FancyBox for interactive image galleries and AOS animations for dynamic scrolling effects. The site features a responsive, user-friendly design with high-quality product images to create an engaging online shopping experience across all devices.",
+    stack: [
+      { name: "Html" },
+      { name: "CSS" },
+      { name: "JavaScript" },
+      { name: "jQuery" },
+    ],
+    projimg: smile3denterprises,
+    projectlink: " http://smile3denterprises.com/",
   },
 
   {
     num: "05",
-    category: "Raretex Fashions",
-    title: "projects 2",
-    desc: " Designed and developed a custom website for RareTex Fashions, utilizing HTML, CSS, Bootstrap, and JavaScript for a responsive layout. Incorporated jQuery FancyBox for stylish image galleries, AOS for smooth scrolling animations, and optimized the site with high-quality product images to enhance the visual experience and user engagement.",
+    category: "Blazon Technology",
+    title: "Software Company Website",
+    desc: " Designed and developed a professional website for Blazon Technology, a software development company, using HTML, CSS, Bootstrap, and JavaScript. Created a responsive and user-friendly interface to showcase the company's services, technology solutions, and business offerings. Focused on modern UI design, smooth navigation, and an engaging user experience across all devices.",
     stack: [
       { name: "Html 5" },
       { name: "CSS 3" },
       { name: "JavaScript" },
       { name: "Bootstrap" },
     ],
-    projimg: raretex,
-    projectlink: "https://www.raretexfashions.com/",
+    projimg: blazon,
+    projectlink: "https://blazon.in/",
   },
   {
     num: "06",
@@ -114,12 +121,18 @@ const projects = [
   },
   {
     num: "07",
-    category: "GR Promoters",
+    category: "Home Loans Canada",
     title: "projects 4",
-    desc: " A fully static website for GR's Lotus has been developed using HTML, CSS, Bootstrap, JavaScript, and jQuery. The website features a responsive design, interactive image galleries, and smooth scrolling effects, making it ideal for promoting apartments and homes for family purchases. Optimized for mobile devices, the site offers an engaging user experience with high-quality visuals and intuitive navigation.",
-    stack: [{ name: "HTML" }, { name: "CSS" }, { name: "Bootstrap" }],
-    projimg: grpromoters,
-    projectlink: "https://grpromoters.com/",
+    desc: "Developed a dynamic and responsive CMS-based website for Home Loans Canada using WordPress. Customized WordPress themes and plugins to create and manage website pages, mortgage services, and home loan content. Implemented user-friendly content management functionality, allowing easy content updates and website maintenance. Focused on responsive layouts, clean UI design, SEO-friendly structure, and seamless navigation across desktop, tablet, and mobile devices.",
+    stack: [
+      { name: "WordPress" },
+      { name: "PHP" },
+      { name: "HTML5" },
+      { name: "CSS3" },
+      { name: "JavaScript" },
+    ],
+    projimg: homeloanscanada,
+    projectlink: "https://homeloanscanada.ca/",
   },
   {
     num: "08",
@@ -220,10 +233,10 @@ const Workslider = () => {
       >
         <div className="sliderinner">
           <div className="container">
-           <div className="title-content text-center">
-                <span className="title-badge">Portfolio</span>
-                <h2>My Portfolio</h2>
-              </div>
+            <div className="title-content text-center">
+              <span className="title-badge">Portfolio</span>
+              <h2>My Portfolio</h2>
+            </div>
             <div className="wrapper">
               <div className="sliderdetails mt-5 mt-md-6">
                 <div className="slidercontent">
@@ -242,7 +255,7 @@ const Workslider = () => {
                   </ul>
                   <div className="border-top">
                     <br></br>
-                    <a href={project.projectlink} target="_blank">
+                    <a href={project.projectlink} target="_blank" style={{display:"flex", width: "fit-content"}}> 
                       <TooltipProvider delayDuration={100}>
                         <Tooltip>
                           <TooltipTrigger className="tooltip-btn">

@@ -1,5 +1,5 @@
 import React from "react";
-import { motion} from "framer-motion";
+import { motion } from "framer-motion";
 import {
   FaHtml5,
   FaCss3Alt,
@@ -14,6 +14,8 @@ import {
   FaGithub,
   FaPaintBrush,
 } from "react-icons/fa";
+import { FaNodeJs } from "react-icons/fa6";
+import { SiExpress } from "react-icons/si";
 
 import { SiMui, SiTailwindcss, SiMysql } from "react-icons/si";
 
@@ -29,6 +31,7 @@ const defaultSkills = {
     { icon: FaCss3Alt, name: "CSS3", color: "#1572B6" },
     { icon: FaJs, name: "JavaScript", color: "#F7DF1E" },
     { icon: FaReact, name: "React.js", color: "#61DAFB" },
+
     { icon: FaWordpress, name: "WordPress", color: "#21759B" },
     { icon: FaBootstrap, name: "Bootstrap", color: "#7952B3" },
     { icon: SiMui, name: "Material UI", color: "#007FFF" },
@@ -36,6 +39,8 @@ const defaultSkills = {
     { icon: FaSass, name: "Sass", color: "#CC6699" },
     { icon: FaPhp, name: "PHP", color: "#777BB4" },
     { icon: FaLaravel, name: "Laravel", color: "#FF2D20" },
+    { icon: FaNodeJs, name: "Node.js", color: "#339933" },
+    { icon: SiExpress, name: "Express.js", color: "#339933" },
     { icon: SiMysql, name: "MySQL", color: "#4479A1" },
     { icon: FaFigma, name: "Figma", color: "#F24E1E" },
     { icon: TbBrandAdobePhotoshop, name: "Photoshop", color: "#31A8FF" },
@@ -54,10 +59,13 @@ const Skills = (skills = defaultSkills) => {
       <div className="container">
         <div className="row">
           <div className="col-lg-4 order-lg-1 order-1">
-            <motion.div className="skills-content " initial={{ y: 50, opacity: 0 }}
+            <motion.div
+              className="skills-content "
+              initial={{ y: 50, opacity: 0 }}
               whileInView={{ y: 0, opacity: 1 }}
               transition={{ duration: 0.8, ease: "easeOut" }}
-              viewport={{ once: false, amount: 0.4 }}>
+              viewport={{ once: false, amount: 0.4 }}
+            >
               <div className="title-content">
                 <span className="title-badge">My Skills</span>
                 <h2>Technologies I worked with.</h2>
@@ -77,10 +85,13 @@ const Skills = (skills = defaultSkills) => {
                 <p>{skills?.title || "Skills & Stack"}</p>
               </div> */}
 
-              <motion.div className="skills-grid-new" initial={{ y: 50, opacity: 0 }}
-              whileInView={{ y: 0, opacity: 1 }}
-              transition={{ duration: 0.8, ease: "easeOut" }}
-              viewport={{ once: false, amount: 0.4 }}>
+              <motion.div
+                className="skills-grid-new"
+                initial={{ y: 50, opacity: 0 }}
+                whileInView={{ y: 0, opacity: 1 }}
+                transition={{ duration: 0.8, ease: "easeOut" }}
+                viewport={{ once: false, amount: 0.4 }}
+              >
                 {defaultSkills.skillslist.map((item, index) => {
                   const Icon = item.icon;
 
