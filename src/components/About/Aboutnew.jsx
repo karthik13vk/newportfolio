@@ -153,7 +153,7 @@ const Aboutnew = () => {
               </div>
 
               <p>
-               I’m a passionate Full Stack Web Developer with 6+ years of experience building modern, responsive, and user-friendly web applications. I specialize in React.js, JavaScript, HTML5, CSS3, Tailwind CSS, Node.js, and Express.js. I enjoy transforming creative designs into interactive, pixel-perfect web experiences using Figma. I also have hands-on experience with PHP, Laravel, CodeIgniter, WordPress, MySQL, and REST API integration. I’m passionate about developing scalable frontend and backend solutions, writing clean and reusable code, and continuously learning new technologies to deliver innovative digital experiences.
+              I&apos;m a passionate Full Stack Web Developer with 6+ years of experience building modern, responsive, and user-friendly web applications. Skilled in React.js, JavaScript, Node.js, PHP, Laravel, and MySQL, I specialize in creating pixel-perfect UI from Figma designs and developing scalable solutions with clean, reusable code.
               </p>
 
               <a href="#portfolio" className="explore-btn">

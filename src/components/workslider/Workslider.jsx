@@ -199,27 +199,27 @@ const Workslider = () => {
     //update project state based on current
     setProject(projects[currentIndex]);
   };
-  const [data, setData] = useState([]);
+  // const [data, setData] = useState([]);
 
-  useEffect(() => {
-    const apiUrl = "https://demo.tbi.net.in/global_web/Apidata/banners";
-    axios
-      .post(apiUrl)
-      .then((response) => {
-        setData(response.data.records);
-      })
-      .catch((error) => {
-        if (error.response) {
-          console.log("Server Error:", error.response.data);
-        } else if (error.request) {
-          console.log("No Response Received");
-        } else {
-          console.log("Error:", error.message);
-        }
-      });
-  }, []);
+  // useEffect(() => {
+  //   const apiUrl = "https://demo.tbi.net.in/global_web/Apidata/banners";
+  //   axios
+  //     .post(apiUrl)
+  //     .then((response) => {
+  //       setData(response.data.records);
+  //     })
+  //     .catch((error) => {
+  //       if (error.response) {
+  //         console.log("Server Error:", error.response.data);
+  //       } else if (error.request) {
+  //         console.log("No Response Received");
+  //       } else {
+  //         console.log("Error:", error.message);
+  //       }
+  //     });
+  // }, []);
 
-  console.log(data);
+  // console.log(data);
 
   return (
     <>

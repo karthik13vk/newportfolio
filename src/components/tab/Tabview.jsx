@@ -27,11 +27,11 @@ import "./tab.scss";
 import { SiMui, SiMysql } from "react-icons/si";
 import { RiTailwindCssFill } from "react-icons/ri";
 import { FaWordpress } from "react-icons/fa6";
-const isMobile = window.innerWidth <= 768; // Adjust the breakpoint as needed
+const isMobile = window.innerWidth <= 768; 
 
 const Variants = {
   initial: {
-    x: isMobile ? -200 : -500, // Change x based on mobile or desktop
+    x: isMobile ? -200 : -500, 
     y: 100,
     opacity: 0,
   },

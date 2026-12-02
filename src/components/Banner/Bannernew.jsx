@@ -67,8 +67,7 @@ const Bannernew = () => {
   return (
     <div className="banner" id="/">
       <div className="container">
-     
-{/* <motion.div
+        {/* <motion.div
   className="banner-icon"
   initial={{ opacity: 0, scale: 0, rotate: -90 }}
   animate={{
@@ -90,56 +89,56 @@ const Bannernew = () => {
 >
   <IoCodeSlash />
 </motion.div> */}
-<motion.div
-  className="floating-icon react-icon"
-  animate={{
-    y: [0, -12, 0],
-    rotate: [0, 10, -10, 0],
-  }}
-  transition={{
-    duration: 4,
-    repeat: Infinity,
-    ease: "easeInOut",
-  }}
->
-  <IoLogoReact />
-</motion.div>
+        <motion.div
+          className="floating-icon react-icon"
+          animate={{
+            y: [0, -12, 0],
+            rotate: [0, 10, -10, 0],
+          }}
+          transition={{
+            duration: 4,
+            repeat: Infinity,
+            ease: "easeInOut",
+          }}
+        >
+          <IoLogoReact />
+        </motion.div>
 
-<motion.div
-  className="floating-icon database-icon"
-  animate={{ y: [0, 15, 0] }}
-  transition={{
-    duration: 3.5,
-    repeat: Infinity,
-    ease: "easeInOut",
-  }}
->
-<IoCodeSlash />
-</motion.div>
+        <motion.div
+          className="floating-icon database-icon"
+          animate={{ y: [0, 15, 0] }}
+          transition={{
+            duration: 3.5,
+            repeat: Infinity,
+            ease: "easeInOut",
+          }}
+        >
+          <IoCodeSlash />
+        </motion.div>
 
-<motion.div
-  className="floating-icon server-icon"
-  animate={{ y: [0, -10, 0], rotate: [0, 5, 0] }}
-  transition={{
-    duration: 4.5,
-    repeat: Infinity,
-    ease: "easeInOut",
-  }}
->
-  <IoServerOutline />
-</motion.div>
+        <motion.div
+          className="floating-icon server-icon"
+          animate={{ y: [0, -10, 0], rotate: [0, 5, 0] }}
+          transition={{
+            duration: 4.5,
+            repeat: Infinity,
+            ease: "easeInOut",
+          }}
+        >
+          <IoServerOutline />
+        </motion.div>
 
-<motion.div
-  className="floating-icon laptop-icon"
-  animate={{ y: [0, 12, 0] }}
-  transition={{
-    duration: 3,
-    repeat: Infinity,
-    ease: "easeInOut",
-  }}
->
-  <IoLaptopOutline />
-</motion.div>
+        <motion.div
+          className="floating-icon laptop-icon"
+          animate={{ y: [0, 12, 0] }}
+          transition={{
+            duration: 3,
+            repeat: Infinity,
+            ease: "easeInOut",
+          }}
+        >
+          <IoLaptopOutline />
+        </motion.div>
 
         <div className="row">
           <div className="col-lg-6">
@@ -159,6 +158,7 @@ const Bannernew = () => {
                 </motion.h1>
                 <motion.div variants={textVariants} className="buttons">
                   <a
+                    className="banner-main-btn"
                     variants={textVariants}
                     href={Karthikeyan_resume}
                     download="Karthikeyan_resume"
@@ -167,7 +167,11 @@ const Bannernew = () => {
                     <FaDownload />{" "}
                   </a>
                   {/* <a variants={textVariants} href='karthik_updated_file_new.pdf' download>See  the Works</a> */}
-                  <a variants={textVariants} href="#contact">
+                  <a
+                    variants={textVariants}
+                    href="#contact"
+                    className="banner-main-btn"
+                  >
                     Contact Us
                   </a>
                 </motion.div>

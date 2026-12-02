@@ -27,9 +27,44 @@
         }
 
         .react-tabs__tab {
+          //    .banner-main-btn {
+          //   display: inline-flex;
+          //   align-items: center;
+          //   justify-content: center;
+          //   gap: 5px;
+          //   padding: 11px 22px;
+          //   border: 1px solid #08d8f5;
+          //   border-radius: 30px;
+          //   color: #fff;
+          //   text-decoration: none;
+          //   font-size: 15px;
+          //   font-weight: 600;
+          //   transition: 0.3s ease;
+
+          //   svg {
+          //     font-size: 18px;
+          //     color: #00d9ff;
+          //     transition: 0.3s ease;
+          //   }
+
+          //   &:hover {
+          //     border-color: transparent;
+          //     background:
+          //       linear-gradient(100deg, #00c9ed, #7950ff) padding-box,
+          //       linear-gradient(100deg, #00c9ed, #7950ff) border-box;
+
+          //     box-shadow: 0 0 20px rgba(0, 217, 255, 0.3);
+
+          //     svg {
+          //       transform: translateY(-3px);
+          //       color: #fff;
+          //     }
+          //   }
+          // }
           width: 90%;
           text-align: center;
-          background: #50505085;
+          background: transparent;
+          border: 1px solid #08d8f5 !important;
           border-radius: 50px;
           border: none;
           padding: 12px 15px;
@@ -41,7 +76,9 @@
             width: 70%;
           }
           &:hover {
-            background: linear-gradient(100deg, #00c9ed, #7950ff);
+            background:
+              linear-gradient(100deg, #00c9ed, #7950ff) padding-box,
+              linear-gradient(100deg, #00c9ed, #7950ff) border-box!important;
             color: #fff;
             box-shadow: 0 0 20px rgba(0, 217, 255, 0.4);
           }
