@@ -42,12 +42,12 @@ const projects = [
     num: "01",
     category: "Starnine Solutions ",
     title: "projects 21",
-    desc: "Developed a custom website for Starnine Solutions, an IT company, using HTML, CSS, Bootstrap, and JavaScript to support their mobile app, web app, and website services. Integrated smooth scroll animations with GSAP and built a dynamic, responsive, and user-friendly design featuring high-quality images for a seamless experience across all devices.",
+    desc: "Developed a custom website for Starnine Solutions using HTML, CSS, Bootstrap, JavaScript, PHP, and CodeIgniter with MVC architecture. Implemented dynamic features to showcase mobile app, web app, and website services. Integrated smooth GSAP scroll animations and created a responsive, user-friendly design with high-quality images for seamless browsing across all devices.",
     stack: [
-      { name: "Html" },
-      { name: "CSS" },
+      { name: "Html, CSS"},
       { name: "JavaScript" },
-      { name: "Bootstrap" },
+      { name: "PHP (CodeIgniter)" },
+       { name: "Mysql" },
       { name: "jQuery" },
     ],
     projimg: starnine,
@@ -255,7 +255,11 @@ const Workslider = () => {
                   </ul>
                   <div className="border-top">
                     <br></br>
-                    <a href={project.projectlink} target="_blank" style={{display:"flex", width: "fit-content"}}> 
+                    <a
+                      href={project.projectlink}
+                      target="_blank"
+                      style={{ display: "flex", width: "fit-content" }}
+                    >
                       <TooltipProvider delayDuration={100}>
                         <Tooltip>
                           <TooltipTrigger className="tooltip-btn">
