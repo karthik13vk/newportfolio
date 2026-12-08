@@ -85,7 +85,7 @@ const experience = {
     {
       company: "Starnine Solutions",
       position: "Front End Web Developer",
-      duration: "Sep 2024 - Present",
+      duration: "Sep 2024 - Sep 2026",
     },
     {
       company: "Blazon Technology",
